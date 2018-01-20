@@ -30,7 +30,28 @@ Users can also inherit the `Engine.BehaviourBase` class and override the `Trigge
 
 ### How to use ? ###
 
-### Notes ###
+The use of this system is pretty straightforward: attach triggers and behaviours on some GameObjects and set the references to achieve a specific goal.
+
+#### Example ####
+
+In this example, let's imagine the implementation of auto-save points:
+
+![The setup of the scene](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Engine/Images/Triggers0.png "When the Player enters the CheckPoint trigger, an auto save is triggered and the CheckPoint is disabled")
+
+We already have a saving class with the following method:
+
+```c#
+SaveManager.Save(); // saves the game current state
+SaveManager.LoadLastSave(); // reloads the last saved state
+```
+
+Let's create our trigger system on the CheckPoint GameObject:
+
+![The trigger system](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Engine/Images/Triggers1.png "The trigger trig the MultipleBehaviour that trig the DisableGameObjectBehaviour then the InvokeBehaviour")
+
+When the player will enter the CheckPoint's trigger, it will trig the *DisableGameObjectBehaviour* then the *InvokeBehaviour* because of the propagation of the *MultipleBehaviour*. The *DisableGameObjectBehaviour* will ensure that this CheckPoint will not be triggered more than one time, and the *InvokeBehaviour* will call the `Save` method from the `SaveManager` script that is given in reference.
+
+We could have imagined the same principle with a trap that invoke the `LoadLastSave` method when the player falls on it.
 
 <br/>
 
