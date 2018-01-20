@@ -46,35 +46,35 @@ When using the Unity Engine Overlay, you can define the DEBUGGING symbol to see 
 ## Features ##
 
 * ### Environment ###
-  * [[Terrain tree replacer|TerrainTreeReplacer]]
+  * [Terrain tree replacer](https://github.com/Artemisia-Absinthium/GGJ18/wiki/TerrainTreeReplacer)
 * ### Systems ###
-  * [[Audio|Audio]]
-  * [[Input|Input]]
-  * [[Localization|Localization]]
-  * [[Triggers|Triggers]]
-  * [[Tweens|Tweens]]
-  * [[User|User]]
+  * [Audio](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Audio)
+  * [Input](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Input)
+  * [Localization](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Localization)
+  * [Triggers](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Triggers)
+  * [Tweens](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Tweens)
+  * [User](https://github.com/Artemisia-Absinthium/GGJ18/wiki/User)
 * ### Utilities ###
   * Attributes
-    * [[Tag selector|TagSelector]]
+    * [Tag selector](https://github.com/Artemisia-Absinthium/GGJ18/wiki/TagSelector)
   * Component Serializers
-    * [[Serializer|Serializer]]
+    * [Serializer](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Serializer)
   * Debugging
-    * [[Wireframe|Wireframe]]
-    * [[Graphic value debugger|GraphicValueDebugger]]
+    * [Wireframe](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Wireframe)
+    * [Graphic value debugger](https://github.com/Artemisia-Absinthium/GGJ18/wiki/GraphicValueDebugger)
   * Extensions
-    * [[Vector3|Vector3]]
+    * [Vector3](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Vector3)
   * Helpers
-    * [[Pairs|Pairs]]
-    * [[Toolbox|Toolbox]]
+    * [Pairs](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Pairs)
+    * [Toolbox](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Toolbox)
   * Optimization
-    * [[Cache|Cache]]
-    * [[Chunk (in progress)|Chunk]]
-    * [[Object pool|ObjectPool]]
-    * [[Scheduling|Scheduling]]
+    * [Cache](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Cache)
+    * [Chunk (in progress)](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Chunk)
+    * [Object pool](https://github.com/Artemisia-Absinthium/GGJ18/wiki/ObjectPool)
+    * [Scheduling](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Scheduling)
   * Security
-    * [[Anti-cheat|AntiCheat]]
-    * [[Game validation|GameValidation]]
-    * [[Encryption|Encryption]]
+    * [Anti-cheat](https://github.com/Artemisia-Absinthium/GGJ18/wiki/AntiCheat)
+    * [Game validation](https://github.com/Artemisia-Absinthium/GGJ18/wiki/GameValidation)
+    * [Encryption](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Encryption)
 
 [[Home|Home]]
