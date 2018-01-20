@@ -48,6 +48,24 @@ public class LocStrEditor : Engine.LocalizeStringBuilder<Strings> {}
 public class LocStrManager : Engine.LocalizedStringManager<Strings> {}
 ```
 
+Now a new Editor menu should appear in `Engine/Localized strings`. Open it and edit the different strings:
+
+![Localization editor window](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Engine/Images/Localization0.png "The localization editor")
+
+Once the string fields are filled, press the **Save** button to save temporary files and **Export** to create the binary file that will be loaded by the manager.
+
+To be able to use localized strings in the code, create a new GameObject and attach the manager inherited from `Engine.LocalizedStringManager<T>` ( `LocStrManager` in the example ).
+
+Now you can access the different strings by using the following code:
+
+```c#
+string gameTitle = LocStrManager.Instance.Get( Strings.GAME_TITLE );
+```
+
+### Notes ###
+
+If localized strings are required in `Awake` functions, it is recommended to set the script execution order for the manager to run before the scripts that need it. The binary loading is effectively performed during the call to manager's `Awake`.
+
 <br/>
 
 |[Previous - Input](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Input)|[Home](https://github.com/Artemisia-Absinthium/GGJ18/wiki/)|[Next - Triggers](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Triggers)|
