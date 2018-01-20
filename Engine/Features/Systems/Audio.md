@@ -65,4 +65,4 @@ And... that's it! The audio system is ready to work.
 
 | | | |
 |---|---|---|
-|[Previous - Terrain Tree Replacer](https://github.com/Artemisia-Absinthium/GGJ18/wiki/TerrainTreeReplacer.md)|[Home](https://github.com/Artemisia-Absinthium/GGJ18/wiki/)|[Next - Input](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Input.md)|
+|[Previous - Terrain Tree Replacer](https://github.com/Artemisia-Absinthium/GGJ18/wiki/TerrainTreeReplacer)|[Home](https://github.com/Artemisia-Absinthium/GGJ18/wiki/)|[Next - Input](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Input)|
