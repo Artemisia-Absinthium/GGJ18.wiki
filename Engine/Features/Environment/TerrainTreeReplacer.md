@@ -20,7 +20,7 @@ If *Replacers* length is not the same as the number of tree models defined for t
 
 When statically batching trees together, the terrain can be sliced in sub-areas by setting the *Chunk Count* field. If both fields are non-zero positives, then terrain is divided in x * y chunks and each of those chunks are statically batching the trees it contains
 
-![Chunk batching](../../Images/TerrainTreeReplacer0.png "On the left, no chunks, all trees are batched together. On the right, a 2x2 chunk slicing")
+![Chunk batching](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Engine/Images/TerrainTreeReplacer0.png "On the left, no chunks, all trees are batched together. On the right, a 2x2 chunk slicing")
 
 Another advantage of the terrain tree replacer is to allow reducing editor load by setting low representation of trees on the terrain and replacing them by high definition models at runtime.
 
