@@ -5,3 +5,4 @@
 - Systems
   - [Audio](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Audio)
   - [Input](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Input)
+  - [Localization](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Localization)
