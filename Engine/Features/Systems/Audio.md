@@ -59,6 +59,7 @@ An additional **Debug Draw** boolean appears when `DEBUGGING` symbol is defined.
 
 And... that's it! The audio system is ready to work.
 
-| | | |
-|---|---|---|
+<br/>
+
 |[Previous - Terrain Tree Replacer](https://github.com/Artemisia-Absinthium/GGJ18/wiki/TerrainTreeReplacer)|[Home](https://github.com/Artemisia-Absinthium/GGJ18/wiki/)|[Next - Input](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Input)|
+|---|---|---|
