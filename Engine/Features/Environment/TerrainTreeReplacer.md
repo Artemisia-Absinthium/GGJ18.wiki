@@ -24,6 +24,6 @@ When statically batching trees together, the terrain can be sliced in sub-areas 
 
 Another advantage of the terrain tree replacer is to allow reducing editor load by setting low representation of trees on the terrain and replacing them by high definition models at runtime.
 
-| | | |
-|---|---|---|
+| | |
+|---|---|
 |[Home](https://github.com/Artemisia-Absinthium/GGJ18/wiki/)|[Next - Audio](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Audio)|
