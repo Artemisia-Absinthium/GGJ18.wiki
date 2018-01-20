@@ -48,20 +48,20 @@ The format of the XML configuration is the following:
 
 ```xml
 <inputs>
-	<actions>
-		<action id="Action1" keyboard-key="A" policy="KEYBOARD_AND_JOYSTICK">
-			<joystick is-axis="false" button="JoystickButton1"/>
-		</action>
-		<action id="Action2" keyboard-key="B" policy="KEYBOARD_AND_JOYSTICK">
-			<joystick is-axis="true">
-				<axis name="JoystickAxis1" positive="true" dead="0.2"/>
-			</joystick>
-		</action>
-	</actions>
-	<joysticks>
-		<horizontal name="JoystickAxis2" dead ="0.2" is-inverted="false" />
-		<vertical name="JoystickAxis3" dead="0.2" is-inverted="false" />
-	</joysticks>
+    <actions>
+        <action id="Action1" keyboard-key="A" policy="KEYBOARD_AND_JOYSTICK">
+            <joystick is-axis="false" button="JoystickButton1"/>
+        </action>
+        <action id="Action2" keyboard-key="B" policy="KEYBOARD_AND_JOYSTICK">
+            <joystick is-axis="true">
+                 <axis name="JoystickAxis1" positive="true" dead="0.2"/>
+            </joystick>
+        </action>
+    </actions>
+    <joysticks>
+        <horizontal name="JoystickAxis2" dead ="0.2" is-inverted="false" />
+        <vertical name="JoystickAxis3" dead="0.2" is-inverted="false" />
+    </joysticks>
 </inputs>
 ```
 
