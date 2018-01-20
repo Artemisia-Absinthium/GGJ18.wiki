@@ -1,7 +1,7 @@
 [Home](https://github.com/Artemisia-Absinthium/GGJ18/wiki/)
 
 [Engine](https://github.com/Artemisia-Absinthium/GGJ18/wiki/EngineHome)
-- Environment
-  - [Terrain Tree Replacer](https://github.com/Artemisia-Absinthium/GGJ18/wiki/TerrainTreeReplacer)
-- Systems
-  - [Audio](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Audio)
+Environment
+- [Terrain Tree Replacer](https://github.com/Artemisia-Absinthium/GGJ18/wiki/TerrainTreeReplacer)
+Systems
+- [Audio](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Audio)
