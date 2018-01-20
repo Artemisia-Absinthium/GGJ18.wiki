@@ -21,7 +21,7 @@ The core of this system is a graph between the rooms that is computed at the sta
 
 This behaviour is described in the following diagram. The green boxes are *AudioRooms*, the blue ones are *AudioGates*, the ear is the *AudioReceiver* and the speaker in the first image is an *AudioEmitter*. The path between *AudioEmitter* and *AudioReceiver* is in red and the virtual position od the `AudioSource` is projected on the orange line and is at the black speaker position in the second image:
 
-![Audio propagation principle](./Audio0.png "First image is initial state, second image contains paths and virtual position of AudioSource")
+![Audio propagation principle](](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Engine/Images/Audio0.png "First image is initial state, second image contains paths and virtual position of AudioSource")
 
 The sound world should be static and may not move. This is for performance reasons because a complete recomputing of Dijkstra would cost too much at runtime. This can still be done by calling the `RegenerateGraph()` method of `AudioGraph`
 
@@ -37,7 +37,7 @@ To create *AudioRooms*, add the `Engine.AudioRoom` component to an empty GameObj
 
 Once two *AudioRooms* have been created, an *AudioGate* can be created between them. To do so, create an empty GameObject and attach the `Engine.AudioGate` component on it. Place the audio gate between the two rooms ( the two *AudioRooms* must be in contact ) and drag the references of the two *AudioRooms* in the **Audio Room A** and **Audio Room B** fields of the *AudioGate*. The **Attenuation** value can be tweaked to modify the cost of the sound passing through this *AudioGate*. The size of the *AudioGate* is controlled by `Transform` size just like *AudioRooms*.
 
-![Audio rooms and gate setup](./Audio1.png "In the top, the script settings, in the bottom the result in editor")
+![Audio rooms and gate setup](](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Engine/Images/Audio1.png "In the top, the script settings, in the bottom the result in editor")
 
 #### AudioReceiver ####
 
@@ -65,4 +65,4 @@ And... that's it! The audio system is ready to work.
 
 | | | |
 |---|---|---|
-|[Previous - Terrain Tree Replacer](../Environment/TerrainTreeReplacer.md)|[Home](../../Home.md)|[Next - Input](../Systems/Input.md)|
+|[Previous - Terrain Tree Replacer](https://github.com/Artemisia-Absinthium/GGJ18/wiki/TerrainTreeReplacer.md)|[Home](https://github.com/Artemisia-Absinthium/GGJ18/wiki/)|[Next - Input](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Input.md)|
