@@ -77,4 +77,4 @@ When using the Unity Engine Overlay, you can define the DEBUGGING symbol to see 
     * [Game validation](https://github.com/Artemisia-Absinthium/GGJ18/wiki/GameValidation)
     * [Encryption](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Encryption)
 
-[[Home|Home]]
+[Home](https://github.com/Artemisia-Absinthium/GGJ18/wiki/)
