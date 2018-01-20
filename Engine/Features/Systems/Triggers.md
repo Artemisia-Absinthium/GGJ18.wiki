@@ -9,8 +9,7 @@ The trigger system is a simple but powerful way to link together triggers and be
 A trigger is attached on any GameObject and can be triggered in different ways depending on the trigger type:
 - **BasicTrigger**: This trigger can only be triggered by script, using the `OnTrigger()` method
 - **CollisionTrigger**: When a collision occurs, this one is triggered and send collision informations to it's *Behaviour*
-- **DelayedTrigger**: Acts like the *BasicTrigger* but trig the *Behaviour* after a given time
-- **TimedTrigger**: Acts like the *DelayedTrigger* but timer is started in the `Start` function.
+- **StartTrigger**: This trigger is trigged when the `Start` method is called
 - **TriggerTrigger**: Just like the *CollisionTrigger*, this trigger is trigged when a `UnityEngine.Trigger` is trigged
 
 The *CollisionTrigger* and the *TriggerTrigger* have an additional option to allow or not to be triggered from script and thereby without `Collision` or `Collider` informations.
@@ -18,6 +17,7 @@ The *CollisionTrigger* and the *TriggerTrigger* have an additional option to all
 Users can also inherit the `Engine.TriggerBase` class and override the `OnTrigger` method to create specific conditions of triggering.
 
 A trigger alone is uneffective. It has to trigger a **Behaviour**:
+- **DelayedBehaviour**: Acts like a filter that delays the triggering of another *Behaviour*
 - **DisableBehaviourBehaviour**: When triggered, this *Behaviour* disable the given Component that inherits from `UnityEngine.Behaviour`
 - **DisableGameObjectBehaviour**: When triggered, this *Behaviour* disable the given GameObject
 - **EnableBehaviourBehaviour**: When triggered, this *Behaviour* enable the given Component that inherits from `UnityEngine.Behaviour`
