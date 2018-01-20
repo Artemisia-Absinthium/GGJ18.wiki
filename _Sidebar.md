@@ -7,3 +7,4 @@
   - [Input](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Input)
   - [Localization](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Localization)
   - [Triggers](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Triggers)
+  - [Tweens](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Tweens)
