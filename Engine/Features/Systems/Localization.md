@@ -40,13 +40,12 @@ Then create two other scripts, one for the editor and an other for the manager:
 
 ```c#
 // LocStrEditor.cs
-public class LocStrEditor : Engine.LocalizeStringBuilder<Strings>
-{
-
+public class LocStrEditor : Engine.LocalizeStringBuilder<Strings> {}
 ```
 
 ```c#
 // LocStrManager.cs
+public class LocStrManager : Engine.LocalizedStringManager<Strings> {}
 ```
 
 <br/>
