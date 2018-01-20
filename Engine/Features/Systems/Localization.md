@@ -16,7 +16,38 @@ When running the game, the manager can reload languages on demand by reading the
 
 ### How to use ? ###
 
+First step is to create the enumeration and inherit the two classes.
 
+Create a new script with a basic enumeration:
+
+```c#
+// Strings.cs
+public enum Strings
+{
+    MAIN_MENU,
+    CREDITS,
+    PLAY,
+    SETTINGS,
+    EXIT,
+    GAME_TITLE,
+    COUNT
+}
+```
+
+**Warning**: This enumeration ***MUST*** end with the *COUNT* value as it is parsed by the manager. This value has to be the last value of the enumeration.
+
+Then create two other scripts, one for the editor and an other for the manager:
+
+```c#
+// LocStrEditor.cs
+public class LocStrEditor : Engine.LocalizeStringBuilder<Strings>
+{
+
+```
+
+```c#
+// LocStrManager.cs
+```
 
 <br/>
 
