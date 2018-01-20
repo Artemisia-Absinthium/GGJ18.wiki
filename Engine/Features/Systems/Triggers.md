@@ -2,6 +2,8 @@
 
 ## Triggers ##
 
+The trigger system is a simple but powerful way to link together triggers and behaviours. For example a lever opening a door, a PNJ starting a quest, entering a room to begin a cutscene... This can be used everywhere to give life fast to a world.
+
 ### How does it work ? ###
 
 ### How to use ? ###
