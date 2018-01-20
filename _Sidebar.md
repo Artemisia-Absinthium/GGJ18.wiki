@@ -4,3 +4,4 @@
   - [Terrain Tree Replacer](https://github.com/Artemisia-Absinthium/GGJ18/wiki/TerrainTreeReplacer)
 - Systems
   - [Audio](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Audio)
+  - [Input](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Input)
