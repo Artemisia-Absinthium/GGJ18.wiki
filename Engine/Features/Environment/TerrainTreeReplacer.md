@@ -26,4 +26,4 @@ Another advantage of the terrain tree replacer is to allow reducing editor load 
 
 | | | |
 |---|---|---|
-| |[[Home|Home]]|[[Next - Audio|Audio]]|
+| |[Home](../../Home.md)|[[Next - Audio|Audio]]|
