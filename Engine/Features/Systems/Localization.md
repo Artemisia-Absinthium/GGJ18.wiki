@@ -64,7 +64,21 @@ string gameTitle = LocStrManager.Instance.Get( Strings.GAME_TITLE );
 
 ### Notes ###
 
+#### Execution order ####
+
 If localized strings are required in `Awake` functions, it is recommended to set the script execution order for the manager to run before the scripts that need it. The binary loading is effectively performed during the call to manager's `Awake`.
+
+#### Supported languages ####
+
+The supported languages are defined in the script `Engine.LocalizedString`. You cand add other languages but this should match the static array defined in `Engine.UserGeneralOptions.s_supportedLanguages`
+
+#### Change language at runtime ####
+
+The current language can be changed at any time using the `LoadLang` function of the manager. For example, to load the french strings, simply call the following code:
+
+```c#
+LocStrManager.Instance.LoadLang( Engine.LocalizedString.Lang.FRENCH );
+```
 
 <br/>
 
