@@ -32,7 +32,7 @@ To be able to access actions and load default bindings, create an empty GameObje
 
 If the *XML Configuration* field is empty, the *InputManager* uses the default configuration defined in the inspector. Otherwise, it loads a XML file from any Resources folders that match the *XML Configuration* value.
 
-**Warning**: The *XML Configuration* field value should not end with `.xml`.
+**Warning**: The *XML Configuration* field value should ***not*** end with `.xml`.
 
 Now you can access any action by using the following code:
 
