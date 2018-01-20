@@ -67,7 +67,7 @@ The format of the XML configuration is the following:
 
 - Action1 uses a joystick button, so is-axis is set to false and button value is provided.
 - Action2 uses a joystick axis, so is-axis is set to true and values of the axis are provided.
-- the policy values are `ONLY_KEBOARD`, `ONLY_JOYSTICK` or `KEYBOARD_AND_JOYSTICK`
+- the policy values are `ONLY_KEYBOARD`, `ONLY_JOYSTICK` or `KEYBOARD_AND_JOYSTICK`
 
 | | | |
 |---|---|---|
