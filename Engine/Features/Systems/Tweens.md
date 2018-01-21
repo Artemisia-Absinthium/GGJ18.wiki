@@ -23,7 +23,17 @@ The first two arguments defines the bounds of the input and the third is the tim
 ```c#
 Engine.TweenEase.EASE_FUNC
 ```
-Where `EASE` can be `IN`, `OUT` or `INOUT` and `FUNC` can be `LINEAR`, `QUAD`, `CUBIC`, `QUART`, `QUINT`, `SINE`, `EXPO`, `CIRC`, `ELASTIC`, `BACK` or `BOUNCE`.
+Where `EASE` can be `IN`, `OUT` or `INOUT` and `FUNC` can be `LINEAR`, `QUAD`, `CUBIC`, `QUART`, `QUINT`, `SINE`, `EXPO`, `CIRC`, `ELASTIC`, `BACK` or `BOUNCE` ( see the image above to have a visual repreentation of each combination ).
+
+The value of the tween can be gathered by calling `myTween.Value` and once completed, `myTween.Complete` returns `true`.
+
+If the *Tween* is no more used, then it has to be collected by the *TweenManager* using the following code:
+
+```c#
+Engine.TweenManager.Instance.RemoveTween( myTween.ID );
+```
+
+
 
 <br/>
 
