@@ -8,9 +8,22 @@ Tweens are the best way to improve the *wow effect* of a movement. Tweens are co
 
 ### How does it work ? ###
 
-
+The *TweenManager* allows getting new Tweens and hold a pool to optimize memory usage of tweens. *Tweens* are simple objects depending on time and retargeting the linear evolution of a value to a custom function. Every script can query a new Tween by defining the bounds of a value and the tweening function.
 
 ### How to use ? ###
+
+To be able to use tweens, create an empty GameObject and attach the `Engine.TweenManager` script on it. Then in C# code, a tween can be queried using this function:
+
+```c#
+Engine.Tween myTween = Engine.TweenManager.Instance.CreateTween( 0.0f, 1.0f, 10.0f, Engine.TweenEase.OUT_BOUNCE, false );
+```
+
+The first two arguments defines the bounds of the input and the third is the time it takes for the input to go from one bound to the other. The fourth argument is the tweening function that is an enumeration value in the following format:
+
+```c#
+Engine.TweenEase.EASE_FUNC
+```
+Where `EASE` can be `IN`, `OUT` or `INOUT` and `FUNC` can be `LINEAR`, `QUAD`, `CUBIC`, `QUART`, `QUINT`, `SINE`, `EXPO`, `CIRC`, `ELASTIC`, `BACK` or `BOUNCE`.
 
 <br/>
 
