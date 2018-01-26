@@ -41,26 +41,28 @@ For exemple, the flow described in the illustration 2 is composed of 4 snapshots
 
 The snapshot 0 is always the entry point of the cutscene, but this can always be override by script ( like all transitions - see API for details ).
 
+**INFO**: There is a missing number: under number 2, the name of the cutscene. All cutscenes must have a different name as it is used to identify cutscenes in a unique way when playing it.
+
 The *snapshot editor* window is composed of the following elements:
-0. **Export button**:
-1. **Export button**:
-2. **Export button**:
-3. **Export button**:
-4. **Export button**:
-5. **Export button**:
-6. **Export button**:
-7. **Export button**:
-8. **Export button**:
-9. **Export button**:
-10. **Export button**:
-11. **Export button**:
-12. **Export button**:
-13. **Export button**:
-14. **Export button**:
-15. **Export button**:
-16. **Export button**:
-17. **Export button**:
-18. **Export button**:
+0. **Export button**: When cutscenes are all completed, this export all the cutscenes to the Resources folder.
+1. **Load cutscene button**: Load a previously saved cutscene.
+2. **Save cutscene button**: Save the current cutscene. If previously saved, no browsing dialog is shown and file is overwritten.
+3. **Select snapshot**: Select the snapshot to edit
+4. **Add snapshot**:
+5. **Move snapshot**:
+6. **Delete snapshot**:
+7. **Sprite name**:
+8. **Remove sprite**:
+9. **Text**:
+10. **Add choice button**:
+11. **Choice text**:
+12. **Chocie target**:
+13. **Remove choice**:
+14. **Enable OK transition**:
+15. **OK transition target**:
+16. **Enable delayed transition**:
+17. **Delayed transition target**:
+18. **Delayed transition time**:
 
 <br/>
 
