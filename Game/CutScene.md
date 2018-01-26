@@ -41,28 +41,28 @@ For exemple, the flow described in the illustration 2 is composed of 4 snapshots
 
 The snapshot 0 is always the entry point of the cutscene, but this can always be override by script ( like all transitions - see API for details ).
 
-**INFO**: There is a missing number: under number 2, the name of the cutscene. All cutscenes must have a different name as it is used to identify cutscenes in a unique way when playing it.
-
 The *snapshot editor* window is composed of the following elements:
 0. **Export button**: When cutscenes are all completed, this export all the cutscenes to the Resources folder.
 1. **Load cutscene button**: Load a previously saved cutscene.
 2. **Save cutscene button**: Save the current cutscene. If previously saved, no browsing dialog is shown and file is overwritten.
-3. **Select snapshot**: Select the snapshot to edit
-4. **Add snapshot**:
-5. **Move snapshot**:
-6. **Delete snapshot**:
-7. **Sprite name**:
-8. **Remove sprite**:
-9. **Text**:
-10. **Add choice button**:
-11. **Choice text**:
-12. **Chocie target**:
-13. **Remove choice**:
-14. **Enable OK transition**:
-15. **OK transition target**:
-16. **Enable delayed transition**:
-17. **Delayed transition target**:
-18. **Delayed transition time**:
+3. **Select snapshot**: Select the snapshot to edit.
+4. **Add snapshot**: Add a new snapshot to the cutscene.
+5. **Move snapshot**: Move the current snapshot to the left or to the right. This is useful to set the first snapshot of the cutscene.
+6. **Delete snapshot**: Delete the current snapshot. A confirmation dialog shows up.
+7. **Sprite name**: Set the name of the sprite to use in this position. The name is one taken from the sprite database.
+8. **Remove sprite**: Remove the sprite at this position and set it to none.
+9. **Text**: A localized string enum index to display in the bottom of the snapshot.
+10. **Add choice button**: Add a choice to the choice table ( max. 4 choices ).
+11. **Choice text**: Set the localized string enum index to display to the given choice.
+12. **Choice target**: Defines in wich snapshot to go when the current choice is selected. Set it to **-1** to end cutscene.
+13. **Remove choice**: Remove the current choice.
+14. **Enable OK transition**: Enables transition when player press OK.
+15. **OK transition target**: Defines in which snapshot to go when player press OK. Set it to **-1** to end cutscene.
+16. **Enable delayed transition**: Enabled transition when there is no action from the player after a given time.
+17. **Delayed transition target**: Defines in which snapshot to go when time is up. Set it to **-1** to end cutscene.
+18. **Delayed transition time**: The delay between the beginning of the snapshot and the transition.
+
+**INFO**: There is a missing number: under number 2, the name of the cutscene. All cutscenes must have a different name as it is used to identify cutscenes in a unique way when playing it.
 
 <br/>
 
