@@ -10,3 +10,4 @@
   - [Tweens](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Tweens)
 
 [Game](https://github.com/Artemisia-Absinthium/GGJ18/wiki/GameHome)
+- [CutScene](https://github.com/Artemisia-Absinthium/GGJ18/wiki/CutScene)
