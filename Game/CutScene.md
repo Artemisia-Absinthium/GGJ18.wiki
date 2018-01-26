@@ -68,13 +68,69 @@ The *snapshot editor* window is composed of the following elements:
 
 When a cutscene is designed and exported, it can be played using scripts.
 
-First, create an empty GameObject and attach a `CutScenePlayer` component to it. This is going to be the manager that is used to play cutscenes. Now the only thing that left to do is calling:
+First, create an empty GameObject and attach a `CutScenePlayer` component to it. This is going to be the manager that is used to play cutscenes. There is an `Adapter` field that needs to be filled in. The `Adapter` is a script that implement the `ICutSceneAdapterBase` interface and wich is designed to receive sprites and texts from the player and dispay it to the screne. There is a default `Adapter` called `CutSceneUIAdapter` that can be attached on any GameObject and then referenced to the `Adapter` field of the `CutScenePlayer`.
+
+Now the only thing left to do is calling:
 
 ```c#
-CutScenePlayer.Instance.Play( "My Scene Name" );
+int instance = CutScenePlayer.Instance.Play( "My Scene Name" );
 ```
 
-This will start the scene named "My Scene Name". *This is the name set in the `Scene Name` field of the *Snapshot editor* and not the name of the saved file!*
+This will start the scene named "My Scene Name". *This is the name set in the `Cutscene Name` field of the *Snapshot editor* and not the name of the saved file!*
+
+To finely control the cutscene flow, one can define a supervisor. A superisor is script implementing the `ICutSceneSupervisorBase` interface and that receive 3 callbacks:
+
+```c#
+// Called when the cutscene is about to transition from _previousSnapshot to _newSnapshot
+// after the player has pressed OK.
+bool OnCutSceneTransitionOk(
+    string _cutSceneName, int _previousSnapshot,
+    int _newSnapshot, ref int _nextScene );
+
+// Called when the cutscene is about to transition from _previousSnapshot to _newSnapshot
+// after the delay time is up.
+bool OnCutSceneTransitionTime(
+    string _cutSceneName, int _previousSnapshot,
+    int _newSnapshot, ref int _nextScene );
+
+// Called when the cutscene is about to transition from _previousSnapshot to _newSnapshot
+// after the player has chosen the choice at index _choiceIndex.
+bool OnCutSceneTransitionChoice(
+    string _cutSceneName, int _previousSnapshot,
+    int _newSnapshot, int _choiceIndex, ref int _nextScene );
+```
+
+All of the 3 methods returns a boolean that inform the `CutScenePlayer` if the transition should be overwritten. If true, then the `_nextScene` value has to be set to the index of an existing snapshot or -1 to end the cutscene.
+
+To play a cutscene using a supervisor, use the following code:
+
+```c#
+int instance = CutScenePlayer.Instance.Play( "My Scene Name", mySupervisor );
+```
+
+It is always possible to retreive the state of a cutscene by calling one of the following functions:
+
+```c#
+// True if a cutscene is currently playing, false otherwise
+bool isPlaying = CutScenePlayer.Instance.IsPlaying();
+
+// True if the given instance is the currently played cutscene, false otherwise, even if another cutscene is playing
+bool isPlaying = CutScenePlayer.Instance.IsPlaying( instance );
+
+// True if the given instance is no more playing but terminated. False otherwise
+bool isFinished = CutScenePlayer.Instance.HasFinished( instance );
+```
+
+Strings used in texts of the snapshots can contains arguments ( ex: "My name is {1}!" ). In this case, arguments can be provided to the `CutScenePlayer` using this code:
+
+```c#
+// instance is the instance returned by the Play function
+// 1 is the index of the argument
+// characterName is an arbitrary object on which ToString() is called when formatting
+CutScenePlayer.Instance.SetArgument( instance, 1, characterName );
+```
+
+There is a maximum of 10 arguments, from index 1 to 11. The argument 0 is reserved for the new-line character (`\n`).
 
 <br/>
 
