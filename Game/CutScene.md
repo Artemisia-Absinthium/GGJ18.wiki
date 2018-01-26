@@ -36,7 +36,8 @@ Sprite names are identifiers: Starts with '_' or letter, then letters, numbers a
 
 ![The snapshot editor window](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Game/Images/CutScene2.png)
 
-
+The *snapshot editor* allows creating frames of the cut-scene and transitions between frames.
+For exemple, the flow described in the illustration 2 is composed of 4 snapshots and 6 transitions.
 
 <br/>
 
