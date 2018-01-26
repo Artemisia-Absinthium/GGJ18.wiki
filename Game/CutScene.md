@@ -43,24 +43,24 @@ The snapshot 0 is always the entry point of the cutscene, but this can always be
 
 The *snapshot editor* window is composed of the following elements:
 0. **Export button**:
-0. **Export button**:
-0. **Export button**:
-0. **Export button**:
-0. **Export button**:
-0. **Export button**:
-0. **Export button**:
-0. **Export button**:
-0. **Export button**:
-0. **Export button**:
-0. **Export button**:
-0. **Export button**:
-0. **Export button**:
-0. **Export button**:
-0. **Export button**:
-0. **Export button**:
-0. **Export button**:
-0. **Export button**:
-0. **Export button**:
+1. **Export button**:
+2. **Export button**:
+3. **Export button**:
+4. **Export button**:
+5. **Export button**:
+6. **Export button**:
+7. **Export button**:
+8. **Export button**:
+9. **Export button**:
+10. **Export button**:
+11. **Export button**:
+12. **Export button**:
+13. **Export button**:
+14. **Export button**:
+15. **Export button**:
+16. **Export button**:
+17. **Export button**:
+18. **Export button**:
 
 <br/>
 
