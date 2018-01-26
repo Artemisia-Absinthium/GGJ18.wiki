@@ -39,6 +39,29 @@ Sprite names are identifiers: Starts with '_' or letter, then letters, numbers a
 The *snapshot editor* allows creating frames of the cut-scene and transitions between frames.
 For exemple, the flow described in the illustration 2 is composed of 4 snapshots and 6 transitions.
 
+The snapshot 0 is always the entry point of the cutscene, but this can always be override by script ( like all transitions - see API for details ).
+
+The *snapshot editor* window is composed of the following elements:
+0. **Export button**:
+0. **Export button**:
+0. **Export button**:
+0. **Export button**:
+0. **Export button**:
+0. **Export button**:
+0. **Export button**:
+0. **Export button**:
+0. **Export button**:
+0. **Export button**:
+0. **Export button**:
+0. **Export button**:
+0. **Export button**:
+0. **Export button**:
+0. **Export button**:
+0. **Export button**:
+0. **Export button**:
+0. **Export button**:
+0. **Export button**:
+
 <br/>
 
 |[Home](https://github.com/Artemisia-Absinthium/GGJ18/wiki/)|
