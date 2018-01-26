@@ -130,7 +130,7 @@ Strings used in texts of the snapshots can contains arguments ( ex: "My name is 
 CutScenePlayer.Instance.SetArgument( instance, 1, characterName );
 ```
 
-There is a maximum of 10 arguments, from index 1 to 11. The argument 0 is reserved for the new-line character (`\n`).
+There is a maximum of 20 arguments, from index 1 to 21. The argument 0 is reserved for the new-line character (`\n`).
 
 <br/>
 
