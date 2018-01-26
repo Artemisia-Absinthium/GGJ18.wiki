@@ -10,11 +10,33 @@ The cutscene editor is split into two subeditors:
 - **Sprite editor**: Defines the sprites used in the cutscenes
 - **Snapshot editor**: Allows editing the cutscene frame by frame
 
+![CutScene snapshot flow](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Game/Images/CutScene4.png)
+
 ### Sprite editor ###
 
 ![The sprite editor window](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Game/Images/CutScene3.png)
 
 To be able to use images for characters when playing the cutscene, these images have to be registered in the sprite database.
+
+The sprite editor is composed of the following items:
+0. **Export button**: When cutscenes are all completed, this export all the cutscenes to the Resources folder.
+1. **Save sprites button**: Save the sprite database. This saving is automatic when leaving the sprite editor.
+2. **Sprite name**: Edits the name of a sprite. This is the name displayed in snapshot editor.
+3. **Sprite reference**: Drag a sprite from hierarchy to this reference. Sprites ***HAVE TO BE*** in Resources folder.
+4. **Delete button**: Delete the sprite. This shows a pop-up dialog to confirm deletion.
+5. **Add button**: Press this button to add a new empty sprite.
+
+#### Notes ####
+
+There is a special sprite name, "none", that is used to define a no-sprite image.
+
+Sprite names are identifiers: Starts with '_' or letter, then letters, numbers and '_', without whitspaces.
+
+### Snapshot editor ###
+
+![The snapshot editor window](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Game/Images/CutScene2.png)
+
+
 
 <br/>
 
