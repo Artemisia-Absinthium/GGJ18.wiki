@@ -12,7 +12,7 @@ The cutscene editor is split into two subeditors:
 
 ### Sprite editor ###
 
-![The sprite editor window](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Game/Images/CutScene1.png)
+![The sprite editor window](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Game/Images/CutScene3.png)
 
 To be able to use images for characters when playing the cutscene, these images have to be registered in the sprite database.
 
