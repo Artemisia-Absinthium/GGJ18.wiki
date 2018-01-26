@@ -64,6 +64,18 @@ The *snapshot editor* window is composed of the following elements:
 
 **INFO**: There is a missing number: under number 2, the name of the cutscene. All cutscenes must have a different name as it is used to identify cutscenes in a unique way when playing it.
 
+## Scripting API ##
+
+When a cutscene is designed and exported, it can be played using scripts.
+
+First, create an empty GameObject and attach a `CutScenePlayer` component to it. This is going to be the manager that is used to play cutscenes. Now the only thing that left to do is calling:
+
+```c#
+CutScenePlayer.Instance.Play( "My Scene Name" );
+```
+
+This will start the scene named "My Scene Name". *This is the name set in the `Scene Name` field of the *Snapshot editor* and not the name of the saved file!*
+
 <br/>
 
 |[Home](https://github.com/Artemisia-Absinthium/GGJ18/wiki/)|
