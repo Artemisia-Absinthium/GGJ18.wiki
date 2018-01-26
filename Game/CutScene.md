@@ -4,13 +4,13 @@
 
 ![A J-RPG-style dialog](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Game/Images/CutScene0.png)
 
+![CutScene snapshot flow](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Game/Images/CutScene4.png)
+
 ## Editor ##
 
-The cutscene editor is split into two subeditors:
+The cutscene editor is split into two sub-editors:
 - **Sprite editor**: Defines the sprites used in the cutscenes
 - **Snapshot editor**: Allows editing the cutscene frame by frame
-
-![CutScene snapshot flow](https://github.com/Artemisia-Absinthium/GGJ18/wiki/Game/Images/CutScene4.png)
 
 ### Sprite editor ###
 
